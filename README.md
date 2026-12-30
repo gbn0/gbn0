@@ -7,8 +7,6 @@
 
 </div>
 
----
-
 ## 🌐 Onde me encontrar
 
 <div align="center">
@@ -18,8 +16,6 @@
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/232175679867846657)
 
 </div>
-
----
 
 <div align="center">
 
